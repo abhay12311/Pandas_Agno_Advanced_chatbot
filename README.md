@@ -4,7 +4,7 @@ An interactive notebook project that uses Agno agents and an OpenAI model to ans
 
 ## What it does
 
-- Loads a dataset from `data.csv` into a pandas DataFrame.
+- Loads a dataset from `data.csv` or any csv into a pandas DataFrame.
 - Builds a lightweight profile from the dataset schema, sample rows, and row count.
 - Uses a human-in-the-loop clarification step when a question is ambiguous.
 - Uses one agent to decide whether the user question needs clarification.
